@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+*.log
+
+# Local XCA exports for the article
+/service-a/src/main/resources/keystore/
+/service-a/src/main/resources/truststore/
+/service-b/src/main/resources/keystore/
+/service-b/src/main/resources/truststore/

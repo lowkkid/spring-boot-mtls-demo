@@ -1,0 +1,13 @@
+spring:
+  ssl:
+    bundle:
+      pem:
+        service-a:
+          keystore:
+            certificate: classpath:keystore/service-a-cert.crt
+            private-key: classpath:keystore/service-a-key.pem
+          truststore:
+            certificate: classpath:truststore/root-ca.crt
+
+server:
+  port: 8080

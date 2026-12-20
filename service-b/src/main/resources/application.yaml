@@ -1,0 +1,16 @@
+spring:
+  ssl:
+    bundle:
+      pem:
+        service-b:
+          keystore:
+            certificate: classpath:keystore/service-b-cert.crt
+            private-key: classpath:keystore/service-b-key.pem
+          truststore:
+            certificate: classpath:truststore/root-ca.crt
+
+server:
+  port: 8081
+  ssl:
+    bundle: service-b
+    client-auth: need
